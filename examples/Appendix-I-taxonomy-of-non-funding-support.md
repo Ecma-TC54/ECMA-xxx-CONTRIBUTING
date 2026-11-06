@@ -5,7 +5,7 @@
 These are types of non-funding support that an Open Source Software project may find themselves needing help for.
  The intention with this list is to enumerate possible ways users of a component or project (e.g. businesses) may offer low-to-medium effort support using available resources they have.
 
-Items in **bold** match items found in (CHAOSS-2020)
+Items in **bold** match items found in ([CHAOSS-2020])
 
 1. Project Branding  
    * Brand Development and Strategy  
@@ -140,4 +140,8 @@ Items in **bold** match items found in (CHAOSS-2020)
 
 ## References
 
-(CHAOSS-2020) CHAOSS [Types of Contributions](https://chaoss.community/?p=3432), first created 2020-02-20
+* ([CHAOSS-2020]) CHAOSS "Types of Contributions" list, first created 2020-02-20
+
+[CHAOSS-2020]:https://chaoss.community/?p=3432 CHAOSS Types of Contributions, first created 2020-02-20
+
+*[CHAOSS]: CHAOSS – Community Health Analytics in Open Source Software – https://www.chaoss.community/about-chaoss/
