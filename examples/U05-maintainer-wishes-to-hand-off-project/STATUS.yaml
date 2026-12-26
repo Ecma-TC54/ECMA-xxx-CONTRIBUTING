@@ -1,0 +1,24 @@
+# U05: Sole remaining Maintainer wishes to pass on their project to someone else
+#
+# After many years of taking care of a project, the Maintainer wishes to move
+# on. They are now looking for candidates to hand off the ownership of the
+# project to, and wish to communicate this to the users of their project. This
+# is equivalent to having a co-maintainer receive the “HANDOFF” status on CPAN.
+---
+spec-version: 1
+file-serial: 2
+project:
+  name: foobarU05
+  contact: foobar-maint@project.example
+claimant:
+  - role: primary-maintainer
+    valid-since: 2021-01-12 10:00:00 UTC
+    contact: foobar5-maint@project.example
+    claims-about: [status]
+status:
+  - claim: handoff
+    since: 2026-11-16
+    reason: Maintainer wishes to spend time on other activities
+    current-status: https://github.com/example/projectU05/main/STATUS.yaml
+    valid-since: 2026-11-16 10:00:00 UTC
+...
